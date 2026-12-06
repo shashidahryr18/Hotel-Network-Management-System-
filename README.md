@@ -2,7 +2,7 @@
 
 ### Computer Network Lab – Academic Project
 
-A hotel network configuration project developed using **Cisco Packet Tracer** as part of the **Computer Network Lab** subject. This project demonstrates the design and implementation of a structured hotel network with multiple departments, VLAN segmentation, router configuration, wireless security and DHCP services.
+A hotel network configuration project developed using **Cisco Packet Tracer** as part of the **Computer Network** subject. This project demonstrates the design and implementation of a structured hotel network with multiple departments, VLAN segmentation, router configuration, wireless security and DHCP services.
 
 ---
 
