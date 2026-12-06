@@ -134,8 +134,10 @@ B.Tech – Information & Communication Technology (ICT)
 
 Marwadi University
 
-**Subject:** Computer Network Lab
+**Subject:** Computer Network
 
 ---
 
 ⭐ If you find this project useful, feel free to explore the repository!
+
+**Thankyou 🙏**
